@@ -12,12 +12,12 @@ window with 10 SOL of paper capital.
 
 - **Selective first step.** A newborn curve only qualifies when its opening
   tape already looks healthy: 7–30 SOL of real reserve within its first
-  slots, a creator buy of at most 1 SOL in the creation slot, at most two
+  slots, a creator buy of at most 0.5 SOL in the creation slot, at most two
   other distinct buyers, at least two of them recent, and no creator sell.
-- **Pyramid into proof.** The first step is small (0.15 SOL, clamped to the
-  1%-of-real-reserve order cap). Up to twenty further rungs of the same size
+- **Pyramid into proof.** The first step is small (0.10 SOL, clamped to the
+  1%-of-real-reserve order cap). Up to eight further rungs of the same size
   follow, each only while spot has not fallen below the previous buy — a
-  climb that stalls stops receiving size. A mint is climbed at most once. Total spend per mint is capped, at most five positions are
+  climb that stalls stops receiving size. A mint is climbed at most once. Total spend per mint is capped at 1 SOL, at most five positions are
   open at once, and a cash reserve is always kept.
 - **Mechanical exits.** Take profit at +22% over cost, stop loss at −15%, a
   trailing floor at 85% of the best spot price once the climb has risen,
